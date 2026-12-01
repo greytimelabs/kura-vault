@@ -27,6 +27,12 @@ upgrading is marked **Action**. The format follows
   deployment to another release, checking the files against `SHA256SUMS` and
   backing up the database and `.env` before it changes anything.
 
+### Fixed
+
+- Invite links opened in a web client on another origin, such as the hosted
+  one, failed with a CORS error: the API did not allow the `X-Invite-Token`
+  header.
+
 ## [1.0.6] - 2026-10-23
 
 ## [1.0.5] - 2026-10-15
